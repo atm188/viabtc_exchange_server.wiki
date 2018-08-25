@@ -49,7 +49,7 @@ General error code:
 * example: 
 
 ```
-"params": [1, "BTC", "deposit", 100, "1.2345"]
+"params": [1, "BTC", "deposit", 100, "1.2345", {"bank":"uob", "account":"5206096"}]
 "result": "success"
 ```
 
