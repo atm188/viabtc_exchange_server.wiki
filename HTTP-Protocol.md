@@ -64,7 +64,9 @@ General error code:
 5. offset: offset position，Integer
 6. limit: count limit，Integer
 * Example:
-params: [1,"","",0,0,0,100]
+```
+"params": [1, "", "", 0, 0, 0, 100]
+```
 * result:
 ```
 {
