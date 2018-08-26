@@ -63,6 +63,8 @@ General error code:
 4. end_time: end time，0 for unlimited, Integer
 5. offset: offset position，Integer
 6. limit: count limit，Integer
+* Example:
+params: [1,"","",0,0,0,100]
 * result:
 ```
 {
