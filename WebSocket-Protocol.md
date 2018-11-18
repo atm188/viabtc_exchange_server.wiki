@@ -167,9 +167,9 @@ General error code:
 * method: `state.unsubscribe`
 * params: none
 
-## Market status in Today API
+## Today's Market status API
 
-**Acquire Market today status**
+**Acquire Today's Market status**
 * method: `today.query`
 * params:
 1. market: market
@@ -177,20 +177,20 @@ General error code:
 
 ```
 {
-    "open": Today open price
-    "last": Today latest price
-    "high": Today highest price
-    "low":  Today lowest price
+    "open": Today's open price
+    "last": Today's latest price
+    "high": Today's highest price
+    "low":  Today's lowest price
     "deal": 24H amount
     "volume": 24H volume
 }
 ```
 
-**Market today status subscription**
+**Today's Market status subscription**
 * method: `today.subscribe`
 * params: market list
 
-**Market Today status notification**
+**Today's Market status notification**
 * method: `today.update`
 * params:
 1. market:
