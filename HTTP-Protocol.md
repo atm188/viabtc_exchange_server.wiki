@@ -181,7 +181,50 @@ params: '[1, "BTCCNY", 1, "10","0.002"]'
 3. offset:
 4. limit:
 * result:
-
+```
+    "result": {
+        "offset": 0,
+        "limit": 100,
+        "total": 4,
+        "orders": [
+            {
+                "id": 516,
+                "market": "ETHBTC",
+                "type": 1,
+                "side": 1,
+                "user": 4,
+                "ctime": 1556517459.197866,
+                "mtime": 1564041822.1644101,
+                "price": "0.031",
+                "amount": "1",
+                "taker_fee": "0.003",
+                "maker_fee": "0.0015",
+                "left": "0.8",
+                "deal_stock": "0.2",
+                "deal_money": "0.0062",
+                "deal_fee": "0.0000093"
+            },
+            {
+                "id": 507,
+                "market": "ETHBTC",
+                "type": 1,
+                "side": 1,
+                "user": 4,
+                "ctime": 1556516892.3948569,
+                "mtime": 1556516892.3948569,
+                "price": "0.0315",
+                "amount": "1",
+                "taker_fee": "0.003",
+                "maker_fee": "0.0015",
+                "left": "1",
+                "deal_stock": "0e-8",
+                "deal_money": "0e-16",
+                "deal_fee": "0e-12"
+            },
+         ...
+         ]
+      }
+```
 **Order depth**
 * method: `order.depth`
 * params:
@@ -189,19 +232,26 @@ params: '[1, "BTCCNY", 1, "10","0.002"]'
 2. limit: count limit，Integer
 3. interval: interval，String, e.g. "1" for 1 unit interval, "0" for no interval
 * result:
-
 ```
 "result": {
     "asks": [
         [
             "8000.00",
             "9.6250"
+        ],
+        [
+            "8010.00",
+            "1.60"
         ]
     ],
     "bids": [
         [
             "7000.00",
             "0.1000"
+        ],
+        [
+            "6900.00",
+            "2.1000"
         ]
     ]
 }
