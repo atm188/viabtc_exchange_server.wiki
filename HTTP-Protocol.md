@@ -230,7 +230,7 @@ params: '[1, "BTCCNY", 1, "10","0.002"]'
 * params:
 1. market：market name
 2. limit: count limit，Integer
-3. interval: interval，String, e.g. "1" for 1 unit interval, "0" for no interval
+3. steps: the resolution/interval of the prices returned in the result，String, e.g. "0.1" for 0.1 unit step - prices returned will be grouped in steps of 0.1 unit; "0" for highest resolution
 * result:
 ```
 "result": {
