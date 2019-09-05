@@ -101,7 +101,7 @@ General error code:
 1. user_id: user ID，Integer
 2. market: market name，String
 3. side: 1: sell, 2: buy，Integer
-4. amount: count，String
+4. amount: amount of currency，String
 5. price: price，String 
 6. taker_fee_rate: String, taker fee
 7. maker_fee_rate: String, maker fee
@@ -112,16 +112,16 @@ General error code:
 * example: 
 
 ```
-params: [1, "BTCCNY", 1, "10", "8000", "0.002", "0.001"]
+params: [1, "BTCCNY", 1, "10", "8000", "0.002", "0.001","trade"]
 ```
 
 **Place market order**
 * method: `order.put_market`
 * params:
-1. user_id: user ID，Integer
-2. market: market name，String
-3. side: 1: sell, 2: buy，Integer
-4. amount: count or amount，String
+1. user_id: Integer, user ID
+2. market: String, market name
+3. side: Integer, 1: sell, 2: buy
+4. amount: String, amount of currency for sell order / amount of base currency for buy order
 5. taker_fee_rate: String, taker fee
 6. source: String, source，up to 30 bytes
 * result: order detail
@@ -130,7 +130,7 @@ params: [1, "BTCCNY", 1, "10", "8000", "0.002", "0.001"]
 * example:
 
 ```
-params: '[1, "BTCCNY", 1, "10","0.002"]'
+params: '[1, "BTCCNY", 1, "10","0.002","trade"]'
 ```
 
 **Cancel order**
