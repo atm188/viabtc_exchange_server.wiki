@@ -102,7 +102,7 @@ General error code:
 2. market: market name，String
 3. side: 1: sell, 2: buy，Integer
 4. amount: count，String
-5. pride: price，String 
+5. price: price，String 
 6. taker_fee_rate: String, taker fee
 7. maker_fee_rate: String, maker fee
 8. source: String, source，up to 30 bytes
@@ -122,7 +122,7 @@ params: [1, "BTCCNY", 1, "10", "8000", "0.002", "0.001"]
 2. market: market name，String
 3. side: 1: sell, 2: buy，Integer
 4. amount: count or amount，String
-5. taker_fee_rate: taker fee
+5. taker_fee_rate: String, taker fee
 6. source: String, source，up to 30 bytes
 * result: order detail
 * error:
